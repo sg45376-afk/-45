@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浜田高校 オープンスクール 2025 | 青春、はじまる。Wow!!!!!!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;900&family=Yuji+Syuku&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- 画像エラーハンドリング用の関数を head 内に定義（エラー防止対策） -->
+    <script>
+        function handleImageError(img) {
+            // 無限ループを防ぐため、エラーハンドラを初期化
+            img.onerror = null;
+            // ローカル画像（image_fadbc4.jpg）が読み込めない場合のバックアップ高解像度アオハル画像（日本の制服カップルイメージ）
+            img.src = 'https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&q=80&w=800';
+            console.log("Local image 'image_fadbc4.jpg' failed to load. Fallback to Web image applied.");
+        }
+    </script>
+
+    <style>
+        :root {
+            --hamako-blue: #005596;
+            --hamako-red: #e60012;
+            --hamako-yellow: #ffeb00;
+        }
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .shuji { font-family: 'Yuji Syuku', serif; }
+        
+        /* 手書き風装飾のスタイル */
+        .sketch-decoration {
+            position: absolute;
+            pointer-events: none;
+            z-index: 10;
+        }
+        .pop-text {
+            text-shadow: 3px 3px 0px rgba(0,0,0,0.1);
+        }
+        .bg-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-10px);
+        }
+        /* 相合い傘アイコン */
+        .umbrella-icon {
+            width: 100px;
+            height: 100px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M10 50 Q50 10 90 50 Z" fill="none" stroke="black" stroke-width="3"/><line x1="50" y1="15" x2="50" y2="80" stroke="black" stroke-width="3"/><path d="M50 80 Q55 85 60 80" fill="none" stroke="black" stroke-width="3"/></svg>');
+        }
+    </style>
+</head>
+<body class="bg-pattern text-slate-800">
+
+    <!-- ナビゲーション -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-sm z-50 border-b-4 border-blue-900 shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-800 text-white w-12 h-12 flex items-center justify-center rounded-lg font-black text-2xl border-2 border-black">H</div>
+                <h1 class="text-xl font-black tracking-tighter">浜田高等学校 <span class="text-sm font-bold block text-blue-800">OPEN SCHOOL 2025</span></h1>
+            </div>
+            <div class="hidden md:flex gap-8 font-bold">
+                <a href="#about" class="hover:text-blue-700">開催概要</a>
+                <a href="#life" class="hover:text-blue-700">学校生活</a>
+                <a href="#classes" class="hover:text-blue-700">授業体験</a>
+                <a href="#apply" class="bg-red-600 text-white px-6 py-2 rounded-full border-2 border-black hover:bg-red-700 transition">参加申込</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section id="about" class="relative pt-32 pb-20 overflow-hidden bg-gradient-to-b from-blue-50 to-white">
+        <!-- 装飾素材 -->
+        <div class="sketch-decoration top-40 left-10 text-pink-500 text-6xl rotate-12 animate-pulse">❤</div>
+        <div class="sketch-decoration bottom-20 right-20 text-yellow-500 text-6xl -rotate-12">★</div>
+        <div class="sketch-decoration top-60 right-10 flex flex-col items-center">
+            <div class="umbrella-icon"></div>
+            <span class="bg-white px-4 py-1 border-2 border-black rounded text-sm font-black rotate-3">アオハル、しよ。</span>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <span class="inline-block bg-yellow-300 text-black px-4 py-1 rounded-md font-black border-2 border-black mb-4 pop-text">Wow!!!!!! I want you!</span>
+                    <h2 class="text-5xl md:text-7xl font-black leading-none mb-6">
+                        浜高でつむぐ<br><span class="text-blue-800">甘酸っぱい青春、</span><br>はじまる。
+                    </h2>
+                    <p class="text-lg font-bold mb-8 text-slate-600 leading-relaxed">
+                        放課後の教室、夕暮れの帰り道、部活に燃える毎日。<br>
+                        勉強だけじゃない、一生モノの恋も友情も、全力になれる仲間がここにいる。<br>
+                        浜田高校の「リアルな青春」を体感しよう！
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <div class="bg-white p-4 border-4 border-black rounded-xl shadow-[8px_8px_0px_rgba(0,0,0,1)]">
+                            <p class="text-sm font-bold text-red-600">📅 開催日</p>
+                            <p class="text-xl font-black">令和7年8月7日(木)</p>
+                        </div>
+                        <div class="bg-white p-4 border-4 border-black rounded-xl shadow-[8px_8px_0px_rgba(0,0,0,1)]">
+                            <p class="text-sm font-bold text-blue-600">📍 会場</p>
+                            <p class="text-xl font-black">浜田高校 講堂・各教室</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <!-- メイン画像：アップロードされた制服を着て笑顔で手を繋ぐ最高の青春写真（image_fadbc4.jpg） -->
+                    <!-- GitHub公開用のパスの大文字小文字ブレに対応するため、srcは「image_fadbc4.jpg」にし、エラー時は handleImageError が自動動作します -->
+                    <div class="relative z-10 border-8 border-white shadow-2xl rounded-2xl overflow-hidden rotate-2 hover:rotate-0 transition duration-500 bg-slate-100">
+                        <img id="hero-couple-img" src="image_fadbc4.jpg" alt="[浜田高校オープンスクールの看板の前で、制服を着て笑顔で手を繋ぎながら歩く日本人の男女高校生]" class="w-full h-[500px] object-cover" onerror="handleImageError(this)">
+                        <div class="absolute bottom-4 right-4 bg-pink-500/95 text-white text-xs font-bold px-3 py-1.5 rounded-full border border-white shadow-lg z-20">
+                            💖 恋も部活も、全力だから美しい。
+                        </div>
+                    </div>
+                    <!-- 背景の遊び心 -->
+                    <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-white border-4 border-black rounded-full flex items-center justify-center text-5xl z-20 animate-bounce">⚽</div>
+                    <div class="absolute -top-10 -right-10 w-24 h-24 bg-red-600 text-white border-4 border-black rounded-full flex items-center justify-center text-4xl z-20">🔥</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学校生活 & 部活ギャラリー -->
+    <section id="life" class="py-20 bg-slate-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h3 class="text-4xl font-black mb-2">学校生活 & 部活動</h3>
+                    <p class="text-slate-400 font-bold">浜高での毎日は、一生モノの思い出になる。</p>
+                </div>
+                <span class="text-yellow-400 text-xl font-black tracking-widest shuji">「本気」になれる場所。</span>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 放課後の甘酸っぱい帰り道（日本のエモい夕暮れ空） -->
+                <div class="group relative overflow-hidden rounded-2xl border-4 border-white/20">
+                    <img src="https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?auto=format&fit=crop&q=80&w=800" alt="[日本の美しい夕暮れの空と電柱、アオハルを感じさせるノスタルジックな風景]" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-6 flex flex-col justify-end">
+                        <p class="font-black text-xl">放課後のアオハル</p>
+                        <p class="text-sm opacity-80">一緒に帰る何気ない時間が、特別な1ページに。</p>
+                    </div>
+                </div>
+                <!-- 部活（夕陽に映えるグラウンド） -->
+                <div class="group relative overflow-hidden rounded-2xl border-4 border-white/20">
+                    <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&q=80&w=800" alt="[夕暮れ時の誰もいないサッカー場、情熱を感じる部活の余韻]" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-6 flex flex-col justify-end">
+                        <p class="font-black text-xl">グラウンドの熱気</p>
+                        <p class="text-sm opacity-80">共に流した汗と涙が、強い絆を育みます。</p>
+                    </div>
+                </div>
+                <!-- 教室ライフ（日本の夕暮れの木製机の教室、エモい光） -->
+                <div class="group relative overflow-hidden rounded-2xl border-4 border-white/20">
+                    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800" alt="[日本の学校の木製机が並ぶノスタルジックな夕方の教室、キュンとする青春の思い出]" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-6 flex flex-col justify-end">
+                        <p class="font-black text-xl">伝統ある浜高の教室</p>
+                        <p class="text-sm opacity-80">ここで笑い合い、共に学び、未来の夢を語る。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- タイムスケジュール -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h3 class="text-4xl font-black text-center mb-16 underline decoration-blue-500 decoration-8 underline-offset-8">Time Schedule</h3>
+            <div class="space-y-6">
+                <div class="flex items-center gap-6 group">
+                    <div class="w-32 text-right font-black text-blue-800 text-xl">8:40 - 9:10</div>
+                    <div class="flex-1 bg-slate-50 p-6 border-l-8 border-blue-800 rounded-r-xl group-hover:bg-blue-50 transition">
+                        <p class="font-black text-lg">受付・教室へ入室</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 group">
+                    <div class="w-32 text-right font-black text-blue-800 text-xl">9:10 - 9:50</div>
+                    <div class="flex-1 bg-slate-50 p-6 border-l-8 border-blue-800 rounded-r-xl group-hover:bg-blue-50 transition">
+                        <p class="font-black text-lg">開会行事（全体会）</p>
+                        <p class="text-sm text-slate-500">放送による挨拶、学校紹介、日程説明</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 group">
+                    <div class="w-32 text-right font-black text-red-600 text-xl">10:00 - 10:50</div>
+                    <div class="flex-1 bg-red-50 p-6 border-l-8 border-red-600 rounded-r-xl shadow-lg">
+                        <p class="font-black text-lg">体験授業（全員参加！）</p>
+                        <p class="text-sm text-slate-600 font-bold">君が選んだ、浜高のリアルな授業を体験！</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 group">
+                    <div class="w-32 text-right font-black text-blue-800 text-xl">10:50 - 11:00</div>
+                    <div class="flex-1 bg-slate-50 p-6 border-l-8 border-blue-800 rounded-r-xl group-hover:bg-blue-50 transition">
+                        <p class="font-black text-lg">アンケート・移動</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 group">
+                    <div class="w-32 text-right font-black text-blue-800 text-xl">11:10 - 12:10</div>
+                    <div class="flex-1 bg-blue-100 p-6 border-l-8 border-blue-800 rounded-r-xl">
+                        <p class="font-black text-lg">希望者プログラム</p>
+                        <p class="text-sm">部活動体験・見学 / 座談会 / Q&Aコーナー</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 体験授業カード -->
+    <section id="classes" class="py-20 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h3 class="text-4xl font-black text-center mb-4">ワクワク、9つの体験。</h3>
+            <p class="text-center font-bold text-slate-500 mb-12">※第1〜3希望を選択してください。</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 1. 国語 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-blue-800 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">国語</span>
+                    <h4 class="text-xl font-black mb-2">言葉の意味の変化</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">『枕草子』の「ありがたきもの」を通じて、時代による言葉の変化を探求。</p>
+                </div>
+                <!-- 2. 地理 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-green-600 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">地理</span>
+                    <h4 class="text-xl font-black mb-2">防災と地理</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">私たちの身近な防災について、地図とデータから読み解きます。</p>
+                </div>
+                <!-- 3. 数学 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-yellow-500 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">数学</span>
+                    <h4 class="text-xl font-black mb-2">数楽（すうがく）入門</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">思考力を問う面白い問題にチャレンジ。数学の本当の楽しさを実感！</p>
+                </div>
+                <!-- 4. 物理 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-indigo-600 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">物理</span>
+                    <h4 class="text-xl font-black mb-2">波の性質を知ろう</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">日常に隠れた「波」の不思議。実験を通じて物理 of 法則を学びます。</p>
+                </div>
+                <!-- 5. 化学 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-emerald-600 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">化学</span>
+                    <h4 class="text-xl font-black mb-2">高分子化合物をつくろう</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">身近な「ナイロン」を実際に合成。化学変化のダイナミズムを体験！</p>
+                </div>
+                <!-- 6. 生物 -->
+                <div class="bg-rose-50 p-8 rounded-3xl border-4 border-red-600 shadow-[10px_10px_0px_rgba(230,0,18,1)] hover-lift relative overflow-hidden">
+                    <div class="absolute -right-5 -bottom-5 text-red-100 text-8xl rotate-12">🍗</div>
+                    <span class="bg-red-600 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">生物</span>
+                    <h4 class="text-xl font-black mb-2">ニワトリの脳 of 解剖</h4>
+                    <p class="text-sm text-red-800 leading-relaxed mb-4">命の神秘に触れる、浜高の名物授業。※12名限定のプレミアム体験。</p>
+                    <div class="bg-white border-2 border-red-600 rounded-lg p-2 text-center">
+                        <p class="text-xs font-bold">解剖の後は…唐揚げでおいしく♡</p>
+                    </div>
+                </div>
+                <!-- 7. 英語 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">英語</span>
+                    <h4 class="text-xl font-black mb-2">Hamako English Class</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">Let's practice together! 楽しくコミュニケーションしながら英語力をアップ。</p>
+                </div>
+                <!-- 8. 美術 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-pink-500 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">美術</span>
+                    <h4 class="text-xl font-black mb-2">平面作品を制作</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">君の感性をカタチに。現役美術部員と一緒に本格的な作品づくりを。</p>
+                </div>
+                <!-- 9. 情報 -->
+                <div class="bg-white p-8 rounded-3xl border-4 border-black shadow-[10px_10px_0px_rgba(0,0,0,1)] hover-lift">
+                    <span class="bg-cyan-500 text-white px-3 py-1 rounded-full text-xs font-bold mb-4 inline-block">情報</span>
+                    <h4 class="text-xl font-black mb-2">仮想空間へ Go!</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed">浜高にいながらどこにでも行ける!? 最新のIT技術を体験しよう。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 申し込み・フッター -->
+    <section id="apply" class="py-24 bg-blue-900 text-white text-center relative">
+        <div class="max-w-3xl mx-auto px-6">
+            <h3 class="text-5xl font-black mb-8 italic">I want you!</h3>
+            <p class="text-2xl font-bold mb-12">次は、君が「浜高生」になる番だ。</p>
+            
+            <div class="bg-white text-slate-800 p-10 rounded-3xl border-8 border-yellow-400 shadow-2xl">
+                <p class="font-black text-xl mb-6">参加申し込みはこちらから！</p>
+                <div class="flex flex-col gap-4">
+                    <!-- 浜田高校公式ホームページへの申込みリンク（別窓表示） -->
+                    <a href="https://www.hamada-hs.ed.jp/" target="_blank" rel="noopener noreferrer" class="block bg-red-600 text-white py-4 rounded-xl font-black text-2xl border-4 border-black shadow-[6px_6px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all">
+                        浜田高校公式HPで申し込む <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xl"></i>
+                    </a>
+                    <p class="text-sm font-bold text-slate-500 italic mt-4">※申し込み手続きは浜田高校の公式HPにて行えます</p>
+                </div>
+            </div>
+            
+            <div class="mt-20 border-t-2 border-white/20 pt-10">
+                <div class="flex flex-col items-center gap-4">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-white text-blue-900 w-10 h-10 flex items-center justify-center rounded font-black">H</div>
+                        <span class="text-lg font-black tracking-widest uppercase">島根県立浜田高等学校</span>
+                    </div>
+                    <p class="text-sm opacity-60">〒697-0024 島根県浜田市黒川町3749 / TEL 0855-22-0043</p>
+                    <p class="text-sm opacity-80 font-bold">公式ホームページ: <a href="https://www.hamada-hs.ed.jp/" target="_blank" rel="noopener noreferrer" class="underline hover:text-yellow-400">https://www.hamada-hs.ed.jp/</a></p>
+                    <p class="text-xs opacity-40">© 2025 Hamada High School All Rights Reserved. Created by Pro Web Designer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
